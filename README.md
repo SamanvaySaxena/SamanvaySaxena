@@ -84,7 +84,7 @@ I'm passionate about building reliable backend systems today while working towar
 
 ### ⚙️ Backend
 
-- Student Management CLI
+- JWT Authentication Backend
 - Flask CRUD API
 - CRM Backend API
 - Appointment Booking Backend 

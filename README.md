@@ -76,7 +76,7 @@ I'm passionate about building reliable backend systems today while working towar
 
 # 📂 Featured Projects
 
-### 🤖 AI & Automation
+### 🔗 API & Workflow Automation
 
 - AI Lead Qualification System
 - AI Appointment Booking Assistant
@@ -85,7 +85,6 @@ I'm passionate about building reliable backend systems today while working towar
 ### ⚙️ Backend Development
 
 - JWT Authentication Backend
-- Flask CRUD API
 - CRM Backend API
 - Appointment Booking Backend 
 

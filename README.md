@@ -82,7 +82,7 @@ I'm passionate about building reliable backend systems today while working towar
 - AI Appointment Booking Assistant
 - AI Automated Customer Support
 
-### ⚙️ Backend
+### ⚙️ Backend Development
 
 - JWT Authentication Backend
 - Flask CRUD API

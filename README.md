@@ -27,7 +27,7 @@ I'm passionate about building reliable backend systems today while working towar
 - 🐍 Building backend applications with **Python**
 - ⚙️ Developing **REST APIs** using **Flask**
 - 🗄️ Working with **SQLite** and relational databases
-- 🤖 Integrating AI using **Gemini API** and **OpenAI API**
+- 🤖 Integrating AI using **Gemini API**
 - 🌐 Deploying applications with **Render**
 - 📚 Currently learning production backend engineering
 - 🎯 Long-term goal: Build advanced AI systems, AI agents, and my own Personal AI Operating System (**Jarvis**)
@@ -114,6 +114,7 @@ The final milestone is building a **Personal AI Operating System (Jarvis)** capa
 # 📫 Contact
 
 📧 **Email:** samsaxena.business@gmail.com
+🌐 **Portfolio** https://portfolio-website-omega-green-13.vercel.app
 
 ---
 

@@ -11,7 +11,7 @@
 
 
 
-<h1 align="center">Hi 👋, I'm Samanvay Saxena</h1>
+<h1 align="center">Samanvay Saxena</h1>
 
 <h3 align="center">
 Backend Developer • Future AI Engineer • Building Intelligent Software Systems with Python

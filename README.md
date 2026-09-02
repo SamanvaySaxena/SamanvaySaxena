@@ -41,7 +41,7 @@ I'm passionate about building reliable backend systems today while working towar
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML5](https://shields.io)
+![HTML5](https://img.shields.io/badge/HTML5-3776AB?style=for-the-badge&logo=HTML5&logoColor=white)
 ### Backend
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=FastAPI)

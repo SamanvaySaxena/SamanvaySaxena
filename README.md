@@ -25,10 +25,11 @@ I'm passionate about building reliable backend systems today while working towar
 # 🚀 About Me
 
 - 🐍 Building backend applications with **Python**
-- ⚙️ Developing **REST APIs** using **Flask**
-- 🗄️ Working with **SQLite** and relational databases
+- ⚙️ Developing **REST APIs** using **FastAPI**
+- 🗄️ Working with **PostgreSQL** and relational databases
 - 🤖 Integrating AI using **Gemini API**
 - 🌐 Deploying applications with **Render**
+- ✨ Comfortable with Backend and basics of Frontend
 - 📚 Currently learning production backend engineering
 - 🎯 Long-term goal: Build advanced AI systems, AI agents, and my own Personal AI Operating System (**Jarvis**)
 
@@ -40,12 +41,12 @@ I'm passionate about building reliable backend systems today while working towar
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
+![HTML5](https://shields.io)
 ### Backend
 
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask)
+![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=FastAPI)
 ![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-003B57?style=for-the-badge&logo=PostgreSQL)
 
 ### Tools
 
@@ -65,12 +66,11 @@ I'm passionate about building reliable backend systems today while working towar
 
 # 📚 Currently Learning
 
-- SQLAlchemy
-- Alembic
 - Object-Oriented Programming (OOP)
 - JWT Authentication
-- PostgreSQL
+- DSA
 - Production Backend Architecture
+- Docker
 
 ---
 
@@ -88,6 +88,9 @@ I'm passionate about building reliable backend systems today while working towar
 - CRM Backend API
 - Appointment Booking Backend 
 
+### ✨ Special Projects
+
+- SanitX
 ---
 
 # 🎯 Long-Term Goal

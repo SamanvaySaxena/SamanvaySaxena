@@ -3,32 +3,30 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,100:161B22&amp;height=180&amp;section=header&amp;text=Samanvay%20Saxena&amp;fontSize=46&amp;fontColor=F0F6FC&amp;fontAlignY=43&amp;desc=Backend%20Engineering%20%7C%20Applied%20AI&amp;descSize=17&amp;descAlignY=68" width="100%" alt="Samanvay Saxena — Backend Engineering and Applied AI" />
+  <h1>Samanvay Saxena</h1>
 
-  <br/>
+  <h3>Backend Engineering &nbsp;·&nbsp; Applied AI &nbsp;·&nbsp; Systems Programming</h3>
 
-  <img src="https://img.shields.io/badge/Backend_Engineering-0D1117?style=for-the-badge&logo=fastapi&logoColor=39FF88" alt="Backend Engineering" />
-  <img src="https://img.shields.io/badge/Applied_AI-0D1117?style=for-the-badge&logo=googlegemini&logoColor=39FF88" alt="Applied AI" />
-  <img src="https://img.shields.io/badge/Systems_Programming-0D1117?style=for-the-badge&logo=c&logoColor=39FF88" alt="Systems Programming" />
+  <p>
+    <em>Building intelligent software. Understanding the systems beneath it.</em>
+  </p>
 
-  <br/><br/>
+  <p>
+    B.Tech Computer Science and Engineering<br/>
+    Vellore Institute of Technology, Vellore
+  </p>
 
-  <em>Building intelligent software. Understanding the systems beneath it.</em>
-
-  <br/><br/>
-
-  <a href="mailto:samanvay.saxena.work@gmail.com">
-    <img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=39FF88" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/samanvay-saxena-b4501342a/">
-    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logoColor=39FF88" alt="LinkedIn" />
-  </a>
+  <p>
+    <a href="mailto:samanvay.saxena.work@gmail.com"><strong>Email</strong></a>
+    &nbsp;&nbsp;|&nbsp;&nbsp;
+    <a href="https://www.linkedin.com/in/samanvay-saxena-b4501342a/"><strong>LinkedIn</strong></a>
+  </p>
 
 </div>
 
 ---
 
-## About Me
+## 01 / About Me
 
 I am a Computer Science and Engineering undergraduate at **Vellore Institute of Technology (VIT), Vellore**, with a primary focus on backend engineering and applied artificial intelligence.
 
@@ -38,64 +36,45 @@ Python is my primary programming language. I am currently learning C to develop 
 
 My long-term goal is to become an Applied AI Engineer with a strong foundation in software architecture and systems engineering, combining intelligent application development with an understanding of the infrastructure beneath it.
 
-- **Education:** B.Tech in Computer Science and Engineering, VIT Vellore (2026–2030)
-- **Primary language:** Python
-- **Currently learning:** C
-- **Core domains:** Backend Engineering, Applied AI and Automation
-- **Exploring:** Agentic AI, AI Security and Systems Programming
+| | |
+| :--- | :--- |
+| **Education** | B.Tech Computer Science and Engineering, VIT Vellore (2026–2030) |
+| **Primary Language** | Python |
+| **Currently Learning** | C |
+| **Core Domains** | Backend Engineering, Applied AI and Automation |
+| **Exploring** | Agentic AI, AI Security and Systems Programming |
 
 ---
 
-## Technical Stack
+## 02 / Technical Stack
 
 ### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=39FF88)
-![C](https://img.shields.io/badge/C_(Learning)-161B22?style=flat-square&logo=c&logoColor=39FF88)
-![SQL](https://img.shields.io/badge/SQL-161B22?style=flat-square&logoColor=39FF88)
+`Python` `SQL` `C — Currently Learning`
 
 ### Backend Engineering
 
-![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=39FF88)
-![Flask](https://img.shields.io/badge/Flask-161B22?style=flat-square&logo=flask&logoColor=39FF88)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-161B22?style=flat-square&logo=sqlalchemy&logoColor=39FF88)
-![REST APIs](https://img.shields.io/badge/REST_APIs-161B22?style=flat-square&logoColor=39FF88)
+`FastAPI` `Flask` `SQLAlchemy` `REST APIs`
 
 ### Databases & Storage
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=39FF88)
-![SQLite](https://img.shields.io/badge/SQLite-161B22?style=flat-square&logo=sqlite&logoColor=39FF88)
-![Supabase](https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=39FF88)
+`PostgreSQL` `SQLite` `Supabase`
 
 ### Artificial Intelligence & Agentic Systems
 
-![Gemini API](https://img.shields.io/badge/Gemini_API-161B22?style=flat-square&logo=googlegemini&logoColor=39FF88)
-![LLM Integration](https://img.shields.io/badge/LLM_Integration-161B22?style=flat-square)
-![AI Agents](https://img.shields.io/badge/AI_Agents-161B22?style=flat-square)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-161B22?style=flat-square)
-![Structured Outputs](https://img.shields.io/badge/Structured_Outputs-161B22?style=flat-square)
+`Gemini API` `LLM Integration` `AI Agents` `Model Context Protocol` `Structured Outputs`
 
 ### Automation & Browser Interaction
 
-![n8n](https://img.shields.io/badge/n8n-161B22?style=flat-square&logo=n8n&logoColor=39FF88)
-![Make](https://img.shields.io/badge/Make.com-161B22?style=flat-square&logo=make&logoColor=39FF88)
-![Playwright](https://img.shields.io/badge/Playwright-161B22?style=flat-square)
+`n8n` `Make.com` `Playwright`
 
 ### Authentication Fundamentals
 
-![JWT](https://img.shields.io/badge/JWT-161B22?style=flat-square&logo=jsonwebtokens&logoColor=39FF88)
-![OAuth](https://img.shields.io/badge/OAuth_2.0-161B22?style=flat-square)
-![Supabase Auth](https://img.shields.io/badge/Supabase_Auth-161B22?style=flat-square&logo=supabase&logoColor=39FF88)
+`JWT` `OAuth 2.0` `Supabase Auth`
 
 ### Development & Deployment
 
-![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=39FF88)
-![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=39FF88)
-![Postman](https://img.shields.io/badge/Postman-161B22?style=flat-square&logo=postman&logoColor=39FF88)
-![PyCharm](https://img.shields.io/badge/PyCharm-161B22?style=flat-square&logo=pycharm&logoColor=39FF88)
-![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=flat-square)
-![Render](https://img.shields.io/badge/Render-161B22?style=flat-square&logo=render&logoColor=39FF88)
-![Vercel](https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=39FF88)
+`Git` `GitHub` `Postman` `PyCharm` `VS Code` `Render` `Vercel`
 
 ### Frontend Integration
 
@@ -103,105 +82,75 @@ I primarily focus on backend and AI development. I am familiar with Next.js proj
 
 ---
 
-## Featured Projects
+## 03 / Featured Projects
 
-<table>
-  <thead>
-    <tr>
-      <th align="left">Project</th>
-      <th align="left">Description</th>
-      <th align="left">Technology Stack</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>
-        <a href="https://github.com/SamanvaySaxena/QuickPod">
-          <strong>QuickPod</strong>
-        </a>
-      </td>
-      <td>
-        An AI-powered application that transforms YouTube videos into structured study guides using transcript extraction and large language models.
-      </td>
-      <td>
-        Python, FastAPI, Gemini API, Supabase, Next.js
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/SamanvaySaxena/SanitX">
-          <strong>SanitX</strong>
-        </a>
-      </td>
-      <td>
-        An AI security application designed to detect potentially malicious prompt injections embedded within PDF and Markdown documents.
-        <br/><br/>
-        <strong>Top 20 — GDG VIT DevJams 2026</strong>
-      </td>
-      <td>
-        Python, FastAPI, PyMuPDF, Gemini API
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <strong>TeamsLookup</strong>
-      </td>
-      <td>
-        A browser automation application that retrieves student email addresses from Microsoft Teams, eliminating repetitive manual lookups and reducing the time required to collect contact information.
-      </td>
-      <td>
-        Playwright, Browser Automation
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <strong>Voice-Controlled AI Coding Agent</strong>
-        <br/><br/>
-        <img src="https://img.shields.io/badge/Status-In_Development-C9A227?style=flat-square" alt="In Development" />
-      </td>
-      <td>
-        A coding-first, voice-controlled AI agent being developed to support repository interaction, code modification, debugging, terminal operations and tool-assisted workflows through natural language voice commands.
-      </td>
-      <td>
-        Python, Speech Recognition, LLMs, MCP
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/SamanvaySaxena/AI-Powered-Appointment-Booking-Assistant">
-          <strong>AI-Powered Appointment Booking Assistant</strong>
-        </a>
-      </td>
-      <td>
-        An AI-assisted appointment scheduling system that integrates natural language processing with automated booking and calendar workflows.
-      </td>
-      <td>
-        Python, Flask, Gemini API, Make.com
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/SamanvaySaxena/AI-Powered-Support-Automation-System">
-          <strong>AI-Powered Support Automation System</strong>
-        </a>
-      </td>
-      <td>
-        An intelligent support automation system designed to classify incoming support requests and streamline repetitive ticket-processing workflows.
-      </td>
-      <td>
-        Python, Gemini API, AI Automation
-      </td>
-    </tr>
-  </tbody>
-</table>
+### [QuickPod](https://github.com/SamanvaySaxena/QuickPod)
+
+**AI-Powered YouTube Study Guide Generator**
+
+An AI-powered application that transforms YouTube videos into structured study guides using transcript extraction and large language models.
+
+**Stack:** `Python` `FastAPI` `Gemini API` `Supabase` `Next.js`
+
+<br/>
+
+### [SanitX](https://github.com/SamanvaySaxena/SanitX)
+
+**Prompt Injection Detection System**
+
+An AI security application designed to detect potentially malicious prompt injections embedded within PDF and Markdown documents.
+
+**Achievement:** Top 20 — GDG VIT DevJams 2026
+
+**Stack:** `Python` `FastAPI` `PyMuPDF` `Gemini API`
+
+<br/>
+
+### TeamsLookup
+
+**Microsoft Teams Contact Lookup Automation**
+
+A browser automation application that retrieves student email addresses from Microsoft Teams, eliminating repetitive manual lookups and reducing the time required to collect contact information.
+
+**Stack:** `Playwright` `Browser Automation`
+
+<br/>
+
+### Voice-Controlled AI Coding Agent
+
+**Status: In Development**
+
+A coding-first, voice-controlled AI agent being developed to support repository interaction, code modification, debugging, terminal operations and tool-assisted workflows through natural language voice commands.
+
+**Stack:** `Python` `Speech Recognition` `LLMs` `MCP`
+
+<br/>
+
+### [AI-Powered Appointment Booking Assistant](https://github.com/SamanvaySaxena/AI-Powered-Appointment-Booking-Assistant)
+
+**Intelligent Appointment Scheduling**
+
+An AI-assisted appointment scheduling system that integrates natural language processing with automated booking and calendar workflows.
+
+**Stack:** `Python` `Flask` `Gemini API` `Make.com`
+
+<br/>
+
+### [AI-Powered Support Automation System](https://github.com/SamanvaySaxena/AI-Powered-Support-Automation-System)
+
+**Intelligent Support Workflow Automation**
+
+An intelligent support automation system designed to classify incoming support requests and streamline repetitive ticket-processing workflows.
+
+**Stack:** `Python` `Gemini API` `AI Automation`
 
 ---
 
-## Experience & Community Involvement
+## 04 / Experience & Community Involvement
 
-### Advanced Developers Group (ADG) — VIT Vellore
+### Advanced Developers Group — ADG VIT
 
-**Junior Core Member | Python**
+**Junior Core Member · Python**
 
 - Contributing to technical projects and collaborative software development within the organization.
 - Contributed to the development of the HackGrid website.
@@ -210,14 +159,14 @@ I primarily focus on backend and AI development. I am familiar with Next.js proj
 
 ### TEDxVITVellore
 
-**Junior Core Member | Finance**
+**Junior Core Member · Finance**
 
 - Contributing to the organization's finance-related activities and event operations.
 - Developing experience in cross-functional collaboration and organizational management.
 
 ---
 
-## Achievements & Technical Highlights
+## 05 / Achievements & Technical Highlights
 
 | Achievement | Details |
 | :--- | :--- |
@@ -229,58 +178,44 @@ I primarily focus on backend and AI development. I am familiar with Next.js proj
 
 ---
 
-## Currently Learning & Building
+## 06 / Currently Learning & Building
 
-```text
-Programming
-├── Advanced Python and Object-Oriented Programming
-├── C Programming
-└── Data Structures and Algorithms
+### Programming
 
-Systems & Backend Engineering
-├── Low-Level Computing Fundamentals
-├── Operating Systems Fundamentals
-└── Backend Architecture
+- Advanced Python and Object-Oriented Programming
+- C Programming
+- Data Structures and Algorithms
 
-Artificial Intelligence
-├── Agentic AI Systems
-├── Model Context Protocol
-└── AI Tool Integration
+### Systems & Backend Engineering
 
-Active Project
-└── Voice-Controlled AI Coding Agent
-```
+- Low-Level Computing Fundamentals
+- Operating Systems Fundamentals
+- Backend Architecture
 
----
+### Artificial Intelligence
 
-## Engineering & Research Interests
+- Agentic AI Systems
+- Model Context Protocol
+- AI Tool Integration
 
-<table>
-  <tr>
-    <td align="left" width="50%">
-      <strong>Artificial Intelligence</strong>
-      <ul>
-        <li>Applied Artificial Intelligence</li>
-        <li>Agentic AI Architectures</li>
-        <li>Large Language Model Evaluation</li>
-        <li>AI Security</li>
-      </ul>
-    </td>
-    <td align="left" width="50%">
-      <strong>Software & Systems Engineering</strong>
-      <ul>
-        <li>Backend Architecture</li>
-        <li>Distributed Systems</li>
-        <li>Systems Programming</li>
-        <li>AI Infrastructure</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+### Active Project
+
+- Voice-Controlled AI Coding Agent
 
 ---
 
-## Engineering Roadmap
+## 07 / Engineering & Research Interests
+
+| Artificial Intelligence | Software & Systems Engineering |
+| :--- | :--- |
+| Applied Artificial Intelligence | Backend Architecture |
+| Agentic AI Architectures | Distributed Systems |
+| Large Language Model Evaluation | Systems Programming |
+| AI Security | AI Infrastructure |
+
+---
+
+## 08 / Engineering Roadmap
 
 My long-term objective is to develop expertise across application-level artificial intelligence and the underlying systems that make intelligent software possible.
 
@@ -296,31 +231,24 @@ Ultimately, I aim to build intelligent systems that combine reasoning, automatio
 
 ---
 
-## Connect With Me
+## 09 / Connect With Me
+
+| Platform | Contact |
+| :--- | :--- |
+| **Email** | [samsaxena.business@gmail.com](mailto:samanvay.saxena.work@gmail.com) |
+| **LinkedIn** | [Samanvay Saxena](https://www.linkedin.com/in/samanvay-saxena-b4501342a/) |
+
+---
 
 <div align="center">
 
-  <a href="mailto:samsaxena.business@gmail.com">
-    <img src="https://img.shields.io/badge/Email-samsaxena.business@gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=39FF88" alt="Email" />
-  </a>
+  <sub>
+    <strong>BACKEND ENGINEERING &nbsp;/&nbsp; APPLIED AI &nbsp;/&nbsp; SYSTEMS ENGINEERING</strong>
+  </sub>
 
   <br/><br/>
 
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
-    <img src="https://img.shields.io/badge/LinkedIn-Samanvay_Saxena-161B22?style=for-the-badge&logoColor=39FF88" alt="LinkedIn" />
-  </a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-  <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,100:161B22&amp;height=8&amp;section=footer" width="100%" alt="" />
-
-  <br/>
-
-  <sub>BACKEND ENGINEERING &nbsp; / &nbsp; APPLIED AI &nbsp; / &nbsp; SYSTEMS ENGINEERING</sub>
+  <sub>Building intelligent software. Understanding the systems beneath it.</sub>
 
 </div>
 
